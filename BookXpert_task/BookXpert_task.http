@@ -1,0 +1,6 @@
+@BookXpert_task_HostAddress = http://localhost:5005
+
+GET {{BookXpert_task_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
